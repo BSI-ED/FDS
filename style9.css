@@ -1,0 +1,10 @@
+
+@media(max-width:1100px),(max-height:600px),(pointer:coarse){
+.mvdlg{position:fixed!important;left:50%!important;top:50%!important;bottom:auto!important;right:auto!important;transform:translate(-50%,-50%)!important;width:min(520px,94vw)!important;max-height:88dvh!important;overflow:auto!important;box-sizing:border-box!important;z-index:80!important;padding:12px!important;overscroll-behavior:contain}
+.mvdlg input,.mvdlg select{box-sizing:border-box;width:100%!important;margin:4px 0!important;min-height:44px;font-size:16px}
+.mvdlg>button:not(.mvx){flex:1 1 130px}
+.mvdlg.mvpic:not([style*="display: none"]){display:grid!important;grid-template-columns:1fr 1fr;gap:8px;width:min(360px,92vw)!important;font-size:0}
+.mvdlg.mvpic button{width:100%;min-height:72px;margin:0!important;font-size:14px;background:rgba(9,34,58,.92)!important}
+.mvdlg.mvpic .mvx{grid-column:1/-1;justify-self:center;width:48px;min-height:48px}}
+@media(max-height:520px){.mvdlg{width:min(640px,86vw)!important;max-height:94dvh!important}.mvdlg input,.mvdlg select{width:48%!important;margin:2px 1%!important}
+.mvdlg.mvpic:not([style*="display: none"]){grid-template-columns:repeat(4,1fr);width:min(560px,94vw)!important}.mvdlg.mvpic .mvx{grid-column:1/-1}}

@@ -1,0 +1,1 @@
+(()=>{const pos=new WeakMap();setInterval(()=>{if(typeof AV==='undefined')return;document.querySelectorAll('.mvdlg').forEach(d=>{if(d.style.display==='none'||!d.childNodes.length){pos.delete(d);return}const p=pos.get(d);if(!p)pos.set(d,[AV.x,AV.z]);else if(Math.hypot(AV.x-p[0],AV.z-p[1])>2){d.style.display='none';pos.delete(d)}})},250)})();

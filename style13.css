@@ -1,0 +1,1 @@
+button:not(.mvx){border:1px solid #5ff0ff!important;border-radius:6px 18px!important;clip-path:none!important;text-transform:none;transition:background-color .15s}button:not(.mvx):hover,button:not(.mvx):active{background:#35dfff33!important}

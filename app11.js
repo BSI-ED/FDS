@@ -1,0 +1,2 @@
+/* une seule fenêtre ouverte à la fois */(()=>{const vu=new WeakMap(),on=d=>d.style.display!=='none'&&d.childNodes.length>0;
+new MutationObserver(()=>{const D=[...document.querySelectorAll('.mvdlg')],neuf=D.find(d=>on(d)&&!vu.get(d));D.forEach(d=>vu.set(d,on(d)));if(neuf)D.forEach(d=>{if(d!==neuf&&on(d)){d.style.display='none';vu.set(d,false)}})}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['style']})})();

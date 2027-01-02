@@ -1,0 +1,4 @@
+button{min-width:52px;min-height:50px;padding:4px 10px!important;line-height:1.2!important;background:rgba(10,45,72,.6)!important;backdrop-filter:blur(4px)}
+button[data-ico]::before{content:attr(data-ico);display:block;font-size:19px;line-height:1.2;text-shadow:0 0 6px #6fe0ff}
+button:has(svg,img)::before{content:none}
+button.mvx,button.mvrond{border-radius:50%!important;min-width:44px;min-height:44px;padding:0!important}

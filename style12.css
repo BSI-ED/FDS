@@ -1,0 +1,1 @@
+button:not(.mvx),button::before,button::after{background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}div:has(>button):not(.mvdlg){background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}

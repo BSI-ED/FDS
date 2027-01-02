@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Metavers Cité</title>
+<meta name="claude:search" content="Metavers Cité : visite 3D avec un avatar. Dehors, des panneaux présentent la programmation de la Cité des sciences ; dedans, une bibliothèque en salles-photo avec des îlots et satellites dans la Zone 42.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style1.css"><link rel="stylesheet" href="css/style2.css"></head><body><div id="sab" style="position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0a1430;color:#fff;font:600 18px system-ui"><svg class="mar" width="120" height="165" viewBox="0 0 80 110" aria-hidden="true"><g class="bb"><path d="M40 40V66" stroke="#14307a" stroke-width="7" stroke-linecap="round"/><circle cx="40" cy="70" r="4" fill="#d9a882"/></g><g class="jb"><path d="M40 68V98" stroke="#0f2158" stroke-width="10" stroke-linecap="round"/><path d="M40 99h9" stroke="#111a2e" stroke-width="7" stroke-linecap="round"/></g><rect x="30" y="35" width="20" height="36" rx="9" fill="#1f46b8"/><g class="ja"><path d="M40 68V98" stroke="#17336f" stroke-width="10" stroke-linecap="round"/><path d="M40 99h9" stroke="#111a2e" stroke-width="7" stroke-linecap="round"/></g><circle cx="41" cy="21" r="12" fill="#d9a882"/><path d="M29 20a12 12 0 0 1 23-5c-8 2-15 0-17 9z" fill="#4a2f1c"/><circle cx="47" cy="21" r="1.6" fill="#111"/><path d="M29 22a12 14 0 0 1 22-10" fill="none" stroke="#5fe8ff" stroke-width="3"/><circle cx="34" cy="23" r="4.5" fill="#5fe8ff"/><g class="ba"><path d="M40 40V66" stroke="#2a58d6" stroke-width="7" stroke-linecap="round"/><circle cx="40" cy="70" r="4" fill="#d9a882"/></g><ellipse cx="40" cy="106" rx="22" ry="3" fill="none" stroke="#5fe8ff" stroke-width="1.5"/></svg><p>Chargement de l’avatar…</p></div><link rel="stylesheet" href="css/style3.css">
+<script src="js/app1.js"></script><div id="mvload" role="status" style="position:fixed;inset:0;z-index:999;background:#06122a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#dff6ff;font:600 16px system-ui"><svg class="mar" width="120" height="165" viewBox="0 0 80 110" aria-hidden="true"><g class="bb"><path d="M40 40V66" stroke="#14307a" stroke-width="7" stroke-linecap="round"/><circle cx="40" cy="70" r="4" fill="#d9a882"/></g><g class="jb"><path d="M40 68V98" stroke="#0f2158" stroke-width="10" stroke-linecap="round"/><path d="M40 99h9" stroke="#111a2e" stroke-width="7" stroke-linecap="round"/></g><rect x="30" y="35" width="20" height="36" rx="9" fill="#1f46b8"/><g class="ja"><path d="M40 68V98" stroke="#17336f" stroke-width="10" stroke-linecap="round"/><path d="M40 99h9" stroke="#111a2e" stroke-width="7" stroke-linecap="round"/></g><circle cx="41" cy="21" r="12" fill="#d9a882"/><path d="M29 20a12 12 0 0 1 23-5c-8 2-15 0-17 9z" fill="#4a2f1c"/><circle cx="47" cy="21" r="1.6" fill="#111"/><path d="M29 22a12 14 0 0 1 22-10" fill="none" stroke="#5fe8ff" stroke-width="3"/><circle cx="34" cy="23" r="4.5" fill="#5fe8ff"/><g class="ba"><path d="M40 40V66" stroke="#2a58d6" stroke-width="7" stroke-linecap="round"/><circle cx="40" cy="70" r="4" fill="#d9a882"/></g><ellipse cx="40" cy="106" rx="22" ry="3" fill="none" stroke="#5fe8ff" stroke-width="1.5"/></svg>Chargement de la Cité…</div><link rel="stylesheet" href="css/style4.css">
+<script>addEventListener('load',()=>{let n=0;const f=()=>++n<40?requestAnimationFrame(f):document.getElementById('mvload')?.remove();requestAnimationFrame(f)});setTimeout(()=>{const l=document.getElementById('mvload');l&&l.remove()},15000)</script>
+<canvas id="c"></canvas><div id="ui"><div id="panels"></div><div id="brand"><b>Metavers Cité</b><span>Bibliothèque · Cité des sciences et de l’industrie</span></div><div id="status" role="status" aria-live="polite"></div><div id="tools"><button data-t="fs" aria-label="Plein écran">⤢</button><button data-t="set" aria-label="Paramètres">⚙</button></div><div id="set"><button data-t="view" hidden>Vue : Table 3D</button><button data-t="fs">Plein écran</button><button data-t="ng">Nouvelle partie</button></div></div>
+<script src="js/app2.js"></script>
+<script src="js/app3.js"></script>
+<script src="js/app4.js"></script><script src="js/app5.js"></script>
+<script src="js/app6.js"></script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script><script async src="https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js"></script>
+<link rel="stylesheet" href="css/style5.css">
+<button id="mvb" aria-expanded="false">☰ Menu</button><div id="mvd"></div><div id="mva"></div>
+<script src="js/app7.js"></script>
+<link rel="stylesheet" href="css/style6.css"><script src="js/app8.js"></script>
+<script src="js/app9.js"></script>
+<link rel="stylesheet" href="css/style7.css"><link rel="stylesheet" href="css/style8.css">
+<script src="js/app10.js"></script><link rel="stylesheet" href="css/style9.css"><script src="js/app11.js"></script><link rel="stylesheet" href="css/style10.css">
+<script src="js/app12.js"></script><link rel="stylesheet" href="css/style11.css">
+<link rel="stylesheet" href="css/style12.css">
+<link rel="stylesheet" href="css/style13.css">
+</body></html>
+
+<link rel="stylesheet" href="css/style14.css" id="mv-responsive-fixes">

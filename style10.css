@@ -1,0 +1,3 @@
+@media(max-width:900px),(max-height:520px),(pointer:coarse){.mvparc{margin-bottom:78px}
+.mvdlg.mvpic:not([style*="display: none"]){background:rgba(6,18,38,.9)!important;border-radius:20px!important;padding:12px!important;text-align:center;line-height:1.6}
+.mvdlg.mvpic::first-line{font-size:16px}}

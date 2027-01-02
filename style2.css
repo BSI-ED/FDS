@@ -1,0 +1,2 @@
+button:not(.mvx){background:linear-gradient(135deg,#071a3af2,#12386ef2 55%,#3b1d6ef2)!important;color:#eafcff!important;border:1px solid #5ff0ff!important;border-radius:6px 18px!important;box-shadow:0 0 10px #35dfff99,inset 0 0 12px #35dfff44!important;letter-spacing:.05em;transition:transform .15s,box-shadow .15s}
+button:not(.mvx):hover,button:not(.mvx):focus-visible{transform:translateY(-2px) scale(1.03);box-shadow:0 0 18px #7af6ff,0 0 30px #a45cff88,inset 0 0 16px #7af6ff66!important}button:not(.mvx):active{transform:scale(.96)}
